@@ -1,91 +1,100 @@
-<img align="center" src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif"/>
+<!-- ===================================================== -->
+<!--                 GitHub Profile README                 -->
+<!-- ===================================================== -->
 
-<h1 align="left">
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28"/>
-  Hi, I'm <strong>Dharanidharan</strong>
-</h1>
+<div align="center">
 
-<h3>Software Developer | Full Stack Developer</h3>
+# <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="32"/> Hey, I'm Dharanidharan
 
-<div align="left">
+### Full Stack Developer • AI Enthusiast • Content Creator • Storyteller
 
-<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Scalable+Applications;Crafting+AI+Experiences;Turning+Ideas+into+Reality;Developer+%7C+Creator+%7C+Problem+Solver" />
 
-<p>
-
-I'm a passionate <strong>Full Stack Developer</strong> who enjoys building scalable, secure, and high-performance applications.
-
-I love developing modern web applications, exploring Artificial Intelligence, and creating innovative solutions that solve real-world problems.
-
-Beyond coding, I'm also a <strong>Content Creator</strong> who enjoys producing tech content and cinematic short films.
-
-</p>
-
-<p>
-
-<img src="https://img.shields.io/badge/🌍_Chennai,_India-1e1e2e?style=for-the-badge"/>
-
-<a href="mailto:ksdharanidharan2005@gmail.com">
-<img src="https://img.shields.io/badge/📧_Email-1e1e2e?style=for-the-badge"/>
-</a>
-
-<a href="https://dharanidharan23.vercel.app">
-<img src="https://img.shields.io/badge/🌐_Portfolio-1e1e2e?style=for-the-badge"/>
-</a>
-
-<img src="https://img.shields.io/badge/🚀_Open_to_Collaborate-1e1e2e?style=for-the-badge"/>
-
-</p>
+<img src="https://komarev.com/ghpvc/?username=Dharanidharan0023&label=Profile+Views&color=0e75b6&style=flat"/>
 
 </div>
 
 ---
 
-# 🌐 Connect With Me
+# 👨‍💻 About Me
+
+<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif"/>
+
+I'm a passionate **Full Stack Developer** from **Chennai, India 🇮🇳**.
+
+I enjoy designing and building scalable applications with modern technologies while constantly learning AI, cloud technologies, and backend architecture.
+
+Outside coding, I create **Tech Content**, produce **Cinematic Short Films**, and enjoy storytelling through technology.
+
+### 🚀 What I Do
+
+- 💻 Full Stack Web Development
+- 🤖 AI Powered Applications
+- ⚡ Backend Architecture
+- 🌐 REST APIs
+- 🔥 Modern React Applications
+- 🎬 Cinematic Short Films
+- 📹 Tech Content Creation
+
+---
+
+# 🎯 Currently
+
+```text
+🚀 Building      → Aira AI Personal Assistant
+🎮 Developing    → Arcade Multi Game Platform
+📚 Learning      → AI • Cloud • System Design
+🌱 Exploring     → LLM Applications
+🤝 Open For      → Collaborations & Open Source
+```
+
+---
+
+# 🌍 Connect With Me
 
 <p align="left">
 
-<a href="https://github.com/Dharanidharan0023">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<a href="mailto:ksdharanidharan2005@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://linkedin.com/in/dharanidharan-k0023">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://dharanidharan23.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
+<a href="https://github.com/Dharanidharan0023">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="mailto:ksdharanidharan2005@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://dharanidharan23.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
 
 </p>
 
 ---
 
-# 🛠️ Tech Stack
+# 🛠 Tech Stack
 
-### 💻 Programming Languages
+## Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=java,python,ts,js,html,css"/>
 </p>
 
-### 🌐 Frontend
+## Frontend
 
 <p>
 <img src="https://skillicons.dev/icons?i=react"/>
 </p>
 
-### ⚙️ Backend & Frameworks
+## Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nestjs,dotnet,nodejs"/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet"/>
 </p>
 
-### 🗄️ Databases
+## Database
 
 <p>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase"/>
@@ -94,18 +103,24 @@ Beyond coding, I'm also a <strong>Content Creator</strong> who enjoys producing 
 
 </p>
 
-### ☁️ Cloud & Deployment
+## Cloud & Deployment
 
 <p>
+
 <img src="https://skillicons.dev/icons?i=gcp,vercel"/>
+
 <img src="https://cdn.simpleicons.org/render/46E3B7" height="48"/>
+
 </p>
 
-### 🧰 Tools
+## Tools
 
 <p>
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
+
 <img src="https://cdn.simpleicons.org/swagger/85EA2D" height="48"/>
+
 </p>
 
 ---
@@ -114,113 +129,160 @@ Beyond coding, I'm also a <strong>Content Creator</strong> who enjoys producing 
 
 ## 🤖 Aira — AI Personal Assistant
 
-**Tech:** React • NestJS • TypeScript • PostgreSQL • Firebase
+> Premium AI Chatbot Experience
 
-- AI-powered chatbot application
-- Premium dark UI
-- Secure authentication
-- Responsive design
+**Tech Stack**
+
+React • NestJS • PostgreSQL • Firebase • TypeScript
+
+### Features
+
+- AI Conversations
+- Authentication
+- Premium Dark UI
+- Responsive Design
+- Secure Backend
 
 ---
 
 ## 🎮 Arcade — Multi Game Platform
 
-**Tech:** React • Firebase • TypeScript
+Modern Arcade Experience
 
-- Multiple arcade games
-- Modern gaming interface
-- Cross-device support
+**Tech**
+
+React • Firebase • TypeScript
+
+### Features
+
+- Multiple Games
+- Responsive
+- Fast Performance
+- Modern UI
 
 ---
 
 ## 🌐 Personal Portfolio
 
-**Tech:** React • Vercel
+Modern portfolio built with React.
 
-- Responsive portfolio website
-- Project showcase
-- Contact integration
+🌍 Live
 
-🌍 **Live:** https://dharanidharan23.vercel.app
+https://dharanidharan23.vercel.app
 
 ---
 
 ## 🎬 Creative Projects
 
 - Cinematic Short Films
-- Tech YouTube Shorts
-- Storytelling with minimal resources
+- Storytelling
+- YouTube Tech Shorts
 
 ---
 
-# 🎓 Education
+# 📊 GitHub Analytics
 
-### 🎓 Bachelor of Technology (Information Technology)
-
-**Alpha College of Engineering**
-
-📅 2022 – 2026
-
-Relevant Coursework
-
-- Data Structures
-- Algorithms
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-
----
-
-# 🌱 Currently Learning
-
-- Artificial Intelligence
-- Cloud Computing
-- System Design
-- Scalable Backend Architecture
-
----
-
-# 🧠 Core Skills
-
-- Full Stack Development
-- REST API Development
-- Backend Architecture
-- Database Design
-- Authentication & Security
-- Problem Solving
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
+<div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dharanidharan0023&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dharanidharan0023&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</p>
+</div>
 
-<p align="center">
+---
+
+<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=Dharanidharan0023&theme=tokyonight&hide_border=true"/>
 
-</p>
+</div>
 
 ---
 
 # 📈 Contribution Graph
 
-<p align="center">
+<div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dharanidharan0023&theme=tokyo-night&hide_border=true"/>
 
-</p>
+</div>
 
 ---
 
-# ❤️ Let's Build Something Amazing Together!
+# 🏆 GitHub Trophies
 
-I'm always excited to collaborate on innovative projects, contribute to open source, and connect with fellow developers.
+<div align="center">
 
-⭐ If you like my work, don't forget to star my repositories!
+<img src="https://github-profile-trophy.vercel.app/?username=Dharanidharan0023&theme=tokyonight&no-frame=true&margin-w=10"/>
+
+</div>
+
+---
+
+# 📚 Education
+
+🎓 **Bachelor of Technology**
+
+Information Technology
+
+**Alpha College of Engineering**
+
+2022 – 2026
+
+---
+
+# 🌱 Learning Journey
+
+```text
+2022 ───────── Started B.Tech IT
+
+2023 ───────── Full Stack Development
+
+2024 ───────── Backend Development
+
+2025 ───────── AI Applications
+
+2026 ───────── Cloud & System Design
+```
+
+---
+
+# 💡 Core Skills
+
+- REST APIs
+- Authentication
+- Database Design
+- Backend Development
+- Cloud Deployment
+- System Design
+- Clean Code
+- Problem Solving
+
+---
+
+# ⚡ Fun Fact
+
+> I love building scalable software during the day and creating cinematic stories after sunset.
+
+---
+
+# 🤝 Open To
+
+- Open Source
+- Freelance
+- Full Stack Projects
+- AI Projects
+- Startup Collaboration
+
+---
+
+<div align="center">
+
+# ❤️ Thanks for visiting!
+
+### If you like my work, consider ⭐ starring my repositories.
+
+### Let's build something amazing together 🚀
+
+</div>
